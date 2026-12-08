@@ -113,6 +113,9 @@ nav{-webkit-transition: height 0.5s;-moz-transition: height 0.5s;transition: hei
 .navbar-inverse{background:var(--zoo-brown-700);border-color:var(--zoo-brown-700);}
 .navbar-inverse .navbar-nav > li > a {color: var(--zoo-yellow-100) !important;font-weight:bold;}
 .navbar-inverse .navbar-nav > li > a:hover{color: #f7b30b !important;}
+/* Current page in the top menu (only "Cloud Native" is a direct link). */
+.navbar-inverse .navbar-nav > li > a[aria-current="page"]{color:var(--zoo-yellow-500) !important;}
+@media (min-width: 768px){.navbar-inverse .navbar-nav > li > a[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--zoo-yellow-500);}}
 .navbar-nav{margin:0 0 0 15px;}
 .sun{display:inline;margin:-7px 0 0 0;padding:0;}
 .navbar-brand{font-family: var(--zoo-font-display);font-size:2em;color:var(--zoo-white) !important;height:50px;line-height:20px;vertical-align:middle;}
@@ -1643,4 +1646,74 @@ footer img{max-width:100%;object-fit:contain;}
 .zh-title{font-size:36px;}
 .zh-h2{font-size:28px;}
 .zh-hero-grid,.zh-why-grid,.zh-standards{gap:24px;}
+}
+
+/* Fifth building block: ZOO-Project-DRU, a wide brown card under the four others.
+   It reuses the animal bubble of .zh-card; only the colours change. */
+.zh-card.zh-card-dru{flex-direction:row;flex-wrap:wrap;align-items:center;gap:32px 48px;margin-top:24px;padding:36px 40px;background:var(--zoo-brown-700);border-color:var(--zoo-brown-700);color:var(--zoo-sand-100);}
+.zh-card-dru .ch-grid{flex-shrink:0;margin:7px auto;}
+.zh-card .ch-info-wrap-5{background-image:url(../images/zoo-elephant.png);}
+.zh-card .ch-img-5 .ch-info-back{background-image:linear-gradient(var(--zh-veil),var(--zh-veil)),url(../images/zoo-elephant-h.png);}
+.zh-card-dru .ch-info-wrap{box-shadow:0 0 0 6px var(--zoo-brown-700),0 0 0 7px var(--zoo-orange-400);}
+.zh-card-dru:is(:hover,:has(a:focus-visible)) .ch-info-wrap{box-shadow:0 0 0 6px var(--zoo-brown-700),0 0 0 7px var(--zoo-yellow-500),0 16px 24px -12px color-mix(in srgb,var(--zoo-brown-900) 70%,transparent);}
+.zh-dru-body{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px;}
+.zh-dru-body p{margin:0;}
+.zh-dru-title{margin:0;font-family:var(--zoo-font-display);font-weight:400;font-size:28px;line-height:1.2;color:var(--zoo-yellow-500);}
+.zh .zh-card-dru .zh-card-tag{font-size:16px;color:var(--zoo-cream-50);}
+.zh-dru-links{display:flex;flex-wrap:wrap;gap:8px 28px;}
+.zh-card-dru .zh-link{margin-top:0;color:var(--zoo-yellow-500);}
+.zh-card-dru .zh-link:hover,.zh-card-dru .zh-link:focus{color:var(--zoo-cream-50);}
+.zh-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.zh-badge{display:inline-block;padding:1px 8px;border-radius:4px;background:var(--zoo-orange-400);font-size:12px;font-weight:700;line-height:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--zoo-brown-900);}
+.zh-badge-outline{padding:0 8px;border:1px solid var(--zoo-sand-100);background:transparent;color:var(--zoo-sand-100);}
+
+/* Cloud Native page (layouts/_default/cloud-native.html). It reuses the home
+   page classes; the rules below are specific to it and prefixed "zh-cn-". */
+.zh-cn code{font-family:Menlo,Monaco,Consolas,"Courier New",monospace;}
+.zh-cn-hero{padding-bottom:88px;}
+.zh .zh-cn-hero-grid{margin-top:40px;align-items:start;}
+.zh-cn-stack{display:flex;flex-direction:column;margin:0;padding:24px;background:var(--zoo-white);border:1px solid var(--zoo-sand-200);border-radius:16px;}
+.zh-cn-layer{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:10px;}
+.zh-cn-layer-app{background:var(--zoo-yellow-100);border:1px solid var(--zoo-sand-200);}
+.zh-cn-layer-dark{background:var(--zoo-brown-700);}
+.zh-cn-layer-darker{background:var(--zoo-brown-900);}
+.zh-cn-kicker{font-size:12px;font-weight:700;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--zoo-taupe-800);}
+.zh-cn-name{font-size:18px;font-weight:700;line-height:1.4;color:var(--zoo-brown-900);}
+.zh-cn-layer-dark .zh-cn-kicker,.zh-cn-layer-darker .zh-cn-kicker{color:var(--zoo-sand-100);}
+.zh-cn-layer-dark .zh-cn-name,.zh-cn-layer-darker .zh-cn-name{color:var(--zoo-cream-50);}
+.zh-cn-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.zh-cn-chips code{padding:3px 8px;border:1px solid var(--zoo-sand-200);border-radius:6px;background:var(--zoo-white);font-size:12px;line-height:18px;color:var(--zoo-brown-900);}
+.zh-cn-pill{padding:3px 10px;border-radius:999px;background:var(--zoo-brown-900);font-size:13px;line-height:18px;color:var(--zoo-sand-100);}
+.zh-cn-pill-accent{background:var(--zoo-yellow-500);font-weight:600;color:var(--zoo-brown-900);}
+.zh-cn-arrow{display:block;align-self:center;stroke:var(--zoo-taupe-600);}
+.zh-cn .zh-cn-method{align-self:flex-start;padding:4px 8px;border-radius:6px;background:var(--zoo-yellow-100);font-size:13px;line-height:18px;color:var(--zoo-brown-900);}
+.zh-cn-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}
+.zh .zh-cn-note{margin:auto 0 0;padding-top:4px;font-size:14px;color:var(--zoo-taupe-800);}
+.zh-cn-note code{padding:2px 6px;border-radius:4px;background:var(--zoo-yellow-100);font-size:13px;color:var(--zoo-brown-900);}
+.zh-cn-note + .zh-link{margin-top:0;}
+.zh-cn .zh-std-list{margin-top:24px;}
+.zh-cn-talk{display:flex;flex-direction:column;gap:12px;padding:32px;background:var(--zoo-brown-700);border-radius:12px;color:var(--zoo-sand-100);}
+.zh-cn-talk p{margin:0;font-size:15px;}
+.zh .zh-cn-talk .zh-cn-talk-kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+.zh-cn-talk-title{margin:0;font-family:var(--zoo-font-display);font-weight:400;font-size:22px;line-height:1.3;color:var(--zoo-yellow-500);}
+.zh-cn-talk .zh-link{margin-top:4px;color:var(--zoo-yellow-500);}
+.zh-cn-talk .zh-link:hover,.zh-cn-talk .zh-link:focus{color:var(--zoo-cream-50);}
+.zh-cn-try{background:var(--zoo-brown-900);color:var(--zoo-cream-50);}
+.zh-cn-try .zh-h2{color:var(--zoo-yellow-500);}
+.zh-cn-try p{margin-bottom:28px;color:var(--zoo-sand-100);}
+.zh-cn-try-grid{align-items:center;}
+.zh-btn-accent{border-color:var(--zoo-yellow-500);background:var(--zoo-yellow-500);color:var(--zoo-brown-900);}
+.zh-btn-accent:hover,.zh-btn-accent:focus{border-color:var(--zoo-cream-50);background:var(--zoo-cream-50);color:var(--zoo-brown-900);text-decoration:none;}
+.zh-btn-light{border-color:var(--zoo-sand-100);background:transparent;color:var(--zoo-cream-50);}
+.zh-btn-light:hover,.zh-btn-light:focus{background:var(--zoo-cream-50);color:var(--zoo-brown-900);text-decoration:none;}
+.zh-cn-code{margin:0;padding:24px;overflow-x:auto;background:var(--zoo-brown-800);border:0;border-radius:12px;font-size:13px;line-height:22px;color:var(--zoo-cream-50);word-break:normal;word-wrap:normal;white-space:pre;}
+.zh-cn-code code{padding:0;background:transparent;font-size:inherit;color:inherit;white-space:pre;}
+.zh-cn-prompt{color:var(--zoo-yellow-500);}
+
+@media (max-width: 767px) {
+.zh-card.zh-card-dru{padding:28px;gap:24px;}
+.zh-cn-hero{padding-bottom:56px;}
+.zh .zh-cn-hero-grid{margin-top:24px;}
+.zh-cn-stack{padding:16px;}
+.zh-cn-code{padding:16px;}
 }
