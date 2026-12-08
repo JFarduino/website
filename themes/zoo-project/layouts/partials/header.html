@@ -8,7 +8,9 @@
 <title>{{ .Title }}</title>
 
     <link href="../../css/bootstrap.css" rel="stylesheet">
-    <link href="../../css/zoo-project.css" rel="stylesheet">
+    {{/* Cache busting: the query string changes whenever zoo-project.css changes. */}}
+    {{ $zooCssVersion := readFile "themes/zoo-project/static/css/zoo-project.css" | md5 }}
+    <link href="../../css/zoo-project.css?v={{ substr $zooCssVersion 0 8 }}" rel="stylesheet">
     <link href="../../css/ol.min.css" rel="stylesheet">
     <link href="../../css/prism.css" rel="stylesheet">
     <link href="//fonts.googleapis.com/css?family=Days+One" rel="stylesheet" type="text/css">

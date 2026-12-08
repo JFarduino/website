@@ -158,3 +158,11 @@ description = 'The ZOO-Project is an open source processing platform, released u
       weight = 4
 
 
+
+# Local development only (`hugo server`): never let the browser reuse a stale
+# CSS or JS file. The published site is not affected.
+[server]
+  [[server.headers]]
+    for = '/**'
+    [server.headers.values]
+      Cache-Control = 'no-store'
