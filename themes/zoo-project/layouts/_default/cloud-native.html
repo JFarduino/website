@@ -61,6 +61,66 @@
     </div>
   </section>
 
+  <section class="zh-section zh-dark zh-cn-cwl" aria-labelledby="dru-cwl">
+    <div class="container">
+      <div class="zh-standards">
+        <div>
+          <h2 class="zh-h2" id="dru-cwl">Reproducible and scalable with CWL</h2>
+          <p>Processes deployed on ZOO-Project-DRU are written in the <a href="https://www.commonwl.org/">Common Workflow Language (CWL)</a>, an open standard for describing how to run command-line tools and connect them into workflows.</p>
+          <ul class="zh-cn-points">
+            <li>
+              <h3 class="zh-h3">Reproducible</h3>
+              <p>Each tool names the container image it runs in, with its version, and declares its inputs and outputs. The same package runs the same software on a laptop and on the cluster, so results can be reproduced.</p>
+            </li>
+            <li>
+              <h3 class="zh-h3">Scalable</h3>
+              <p>Each step runs in its own container. With Calrissian, independent steps, and each element of a scattered step, run in parallel as separate pods, within the CPU and memory limits you set.</p>
+            </li>
+            <li>
+              <h3 class="zh-h3">Portable</h3>
+              <p>CWL is not a ZOO-Project format: the package you deploy also runs with other runners that support the CWL standards, from a workstation to cloud and HPC environments.</p>
+            </li>
+          </ul>
+        </div>
+        <figure class="zh-cn-snippet">
+          <figcaption>Simplified example: ndvi-workflow.cwl</figcaption>
+          <pre class="zh-cn-code"><code>cwlVersion: v1.0
+class: Workflow
+requirements:
+  ScatterFeatureRequirement: {}
+inputs:
+  scenes: File[]
+outputs:
+  results:
+    type: File[]
+    outputSource: ndvi/result
+steps:
+  ndvi:
+    run:
+      class: CommandLineTool
+      requirements:
+        DockerRequirement:
+          <span class="zh-cn-comment"># Image and version of the tool</span>
+          dockerPull: ghcr.io/example/ndvi:1.0.0
+      baseCommand: ndvi
+      inputs:
+        scene:
+          type: File
+          inputBinding: {position: 1}
+      outputs:
+        result:
+          type: File
+          outputBinding: {glob: "*.tif"}
+    in:
+      scene: scenes
+    <span class="zh-cn-comment"># One run per scene, in parallel</span>
+    scatter: scene
+    out: [result]</code></pre>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="zh-section" aria-labelledby="dru-runners">
     <div class="container">
       <h2 class="zh-h2" id="dru-runners">Choose your workflow engine</h2>
