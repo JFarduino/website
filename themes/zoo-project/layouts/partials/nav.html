@@ -7,7 +7,7 @@
      <span class="icon-bar"></span>
      <span class="icon-bar"></span>
     </button>
-    <a class="navbar-brand" href="/"><img src="../../images/zoo-sun-logo.png" class="img-responsive sun" /> ZOO-Project</a>
+    <a class="navbar-brand" href="{{ "" | relURL }}"><img src="{{ "images/zoo-sun-logo.png" | relURL }}" class="img-responsive sun" /> ZOO-Project</a>
    </div>
    <div class="collapse navbar-collapse navbar-right navbar-ex1-collapse">
      <ul class="nav navbar-nav">
@@ -28,24 +28,24 @@
 
 
 
-	    <li><a href="../../about/tribe/"{{ if eq $.RelPermalink "/about/tribe/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-users"></i> Tribe</a></li>
+	    <li><a href="{{ "about/tribe/" | relURL }}"{{ if eq $.RelPermalink ("about/tribe/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-users"></i> Tribe</a></li>
 
 
 
 
-	    <li><a href="../../about/event/"{{ if eq $.RelPermalink "/about/event/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-microphone"></i> Events</a></li>
+	    <li><a href="{{ "about/event/" | relURL }}"{{ if eq $.RelPermalink ("about/event/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-microphone"></i> Events</a></li>
 
 
 
 
-	    <li><a href="../../about/identity/"{{ if eq $.RelPermalink "/about/identity/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-paw"></i> Identity</a></li>
+	    <li><a href="{{ "about/identity/" | relURL }}"{{ if eq $.RelPermalink ("about/identity/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-paw"></i> Identity</a></li>
 
 
 
          </ul>
        </li>
 
-      <li><a href="../../cloud-native/"{{ if eq .Layout "cloud-native" }} aria-current="page"{{ end }}>Cloud Native</a></li>
+      <li><a href="{{ "cloud-native/" | relURL }}"{{ if eq .Layout "cloud-native" }} aria-current="page"{{ end }}>Cloud Native</a></li>
 
 
       <li class="dropdown">
@@ -62,7 +62,7 @@
 
 
 	    <li class="dropdown-header">Application</li>
-	    <li><a href="../../resources/download/"{{ if eq $.RelPermalink "/resources/download/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-download"></i> Download</a></li>
+	    <li><a href="{{ "resources/download/" | relURL }}"{{ if eq $.RelPermalink ("resources/download/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-download"></i> Download</a></li>
 	    <li class="divider"></li>
 
 
@@ -72,8 +72,8 @@
 
 
 	    <li class="dropdown-header">Documentation</li>
-	    <li><a href="../../resources/userguide/"{{ if eq $.RelPermalink "/resources/userguide/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-book"></i> User Guide</a></li>
-	    <li><a href="../../resources/workshops/"{{ if eq $.RelPermalink "/resources/workshops/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-laptop"></i> Workshops</a></li>
+	    <li><a href="{{ "resources/userguide/" | relURL }}"{{ if eq $.RelPermalink ("resources/userguide/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-book"></i> User Guide</a></li>
+	    <li><a href="{{ "resources/workshops/" | relURL }}"{{ if eq $.RelPermalink ("resources/workshops/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-laptop"></i> Workshops</a></li>
 	    <li><a href="https://zoo-project.github.io/docs/C_API/"><i class="fa fa-fw fa-file-code-o"></i> API</a></li>
 	    <li class="divider"></li>
 
@@ -84,8 +84,8 @@
 
 
 	    <li class="dropdown-header">Media</li>
-	    <li><a href="../../resources/examples/"{{ if eq $.RelPermalink "/resources/examples/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-globe"></i> Examples</a></li>
-	    <li><a href="../../resources/presentation/"{{ if eq $.RelPermalink "/resources/presentation/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-slideshare"></i> Presentations</a></li>
+	    <li><a href="{{ "resources/examples/" | relURL }}"{{ if eq $.RelPermalink ("resources/examples/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-globe"></i> Examples</a></li>
+	    <li><a href="{{ "resources/presentation/" | relURL }}"{{ if eq $.RelPermalink ("resources/presentation/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-slideshare"></i> Presentations</a></li>
 
 
 
@@ -118,8 +118,8 @@
 
 
 	    <li class="dropdown-header">Sponsor</li>
-	    <li><a href="../../get-involved/sponsorship/"{{ if eq $.RelPermalink "/get-involved/sponsorship/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-money"></i> Sponsorship</a></li>
-	    <li><a href="../../get-involved/knowledge_partners/"{{ if eq $.RelPermalink "/get-involved/knowledge_partners/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-graduation-cap"></i> Knowledge partners</a></li>
+	    <li><a href="{{ "get-involved/sponsorship/" | relURL }}"{{ if eq $.RelPermalink ("get-involved/sponsorship/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-money"></i> Sponsorship</a></li>
+	    <li><a href="{{ "get-involved/knowledge_partners/" | relURL }}"{{ if eq $.RelPermalink ("get-involved/knowledge_partners/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-graduation-cap"></i> Knowledge partners</a></li>
 	    <li class="divider"></li>
 
 
@@ -129,7 +129,7 @@
 
 
 	    <li class="dropdown-header">Support</li>
-	    <li><a href="../../get-involved/feed_animals/"{{ if eq $.RelPermalink "/get-involved/feed_animals/" }} aria-current="page"{{ end }}><i class="fa fa-fw fa-thumbs-o-up"></i> Feed the animals</a></li>
+	    <li><a href="{{ "get-involved/feed_animals/" | relURL }}"{{ if eq $.RelPermalink ("get-involved/feed_animals/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-thumbs-o-up"></i> Feed the animals</a></li>
 
 
 
@@ -147,7 +147,7 @@
 <nav class="navbar navbar-lower" role="navigation">
 <div class="container">
    <ol class="breadcrumb zbr">
-  <li class="active"><a href="../../"><i class="fa fa-home"></i></a></li>
+  <li class="active"><a href="{{ "" | relURL }}"><i class="fa fa-home"></i></a></li>
    <li class="active">ZOO-Project</li>
    {{ if .IsHome }}
         <li class="active">Home</li>
