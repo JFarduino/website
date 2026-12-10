@@ -93,6 +93,11 @@ Arial, sans-serif).
    under the home page title): OSGeo requires it on the home page of its
    projects. Do not remove it, and keep its own green and teal colours (no
    filter or recolouring).
+10. **Conference logos** (`images/conferences/`): one file per event, named
+    `EVENT-YEAR` (`foss4g-2022.png`, `foss4g-asia-2024.png`), shared by the
+    Presentations and Workshops pages. They are decorative (`alt=""`), since
+    the event name is written under each one. Use a transparent or white
+    background, and put the file's real `width` and `height` on the `<img>`.
 
 ## 4. Known issues
 
