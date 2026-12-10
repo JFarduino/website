@@ -83,6 +83,16 @@ Arial, sans-serif).
    `zh-logo-tile`…) are in the "Interior pages" block at the end of
    `zoo-project.css`, followed by one short block per page whose selectors all
    start with `.zh-p-NAME`.
+8. **Events page map** (`layouts/about/event.html`): the "Next event" card
+   sits on a full-width band with an OpenLayers map of the host city
+   (OpenStreetMap tiles). Keep the visible "© OpenStreetMap contributors"
+   credit, which the tile licence requires. For a new event, change the
+   card, the pin label and the coordinates in the script at the end of the
+   page; the script puts the city in the free space beside the card.
+9. **OSGeo Project badge** (`images/osgeo-project.svg`, class `zh-osgeo`,
+   under the home page title): OSGeo requires it on the home page of its
+   projects. Do not remove it, and keep its own green and teal colours (no
+   filter or recolouring).
 
 ## 4. Known issues
 
