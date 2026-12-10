@@ -14,7 +14,7 @@
             <a href="{{ site.Params.docsURL }}kernel/dru.html" class="zh-btn zh-btn-outline">Read the documentation</a>
           </div>
         </div>
-        <figure class="zh-cn-stack" role="img" aria-label="A CWL Application Package is deployed to the ZOO-Kernel, which runs it on Kubernetes with Calrissian, Argo Workflows or WES">
+        <figure class="zh-cn-stack" role="img" aria-label="A CWL Application Package is deployed to the ZOO-Kernel, which runs it on a Kubernetes cluster with Calrissian or Argo Workflows, or on an HPC cluster through WES">
           <div class="zh-cn-layer zh-cn-layer-app">
             <span class="zh-cn-kicker">Your application</span>
             <span class="zh-cn-name">CWL Application Package</span>
@@ -26,11 +26,23 @@
             <span class="zh-cn-name">ZOO-Kernel · OGC API – Processes</span>
             <span class="zh-cn-chips"><span class="zh-cn-pill">Deploy</span><span class="zh-cn-pill">Replace</span><span class="zh-cn-pill">Undeploy</span><span class="zh-cn-pill">Execute</span></span>
           </div>
-          <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
-          <div class="zh-cn-layer zh-cn-layer-darker">
-            <span class="zh-cn-kicker">Cluster</span>
-            <span class="zh-cn-name">Kubernetes</span>
-            <span class="zh-cn-chips"><span class="zh-cn-pill zh-cn-pill-accent">Calrissian</span><span class="zh-cn-pill zh-cn-pill-accent">Argo Workflows</span><span class="zh-cn-pill zh-cn-pill-accent">WES</span></span>
+          <div class="zh-cn-targets">
+            <div class="zh-cn-target">
+              <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
+              <div class="zh-cn-layer zh-cn-layer-darker">
+                <span class="zh-cn-kicker">Cluster</span>
+                <span class="zh-cn-name">Kubernetes</span>
+                <span class="zh-cn-chips"><span class="zh-cn-pill zh-cn-pill-accent">Calrissian</span><span class="zh-cn-pill zh-cn-pill-accent">Argo Workflows</span></span>
+              </div>
+            </div>
+            <div class="zh-cn-target">
+              <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
+              <div class="zh-cn-layer zh-cn-layer-darker">
+                <span class="zh-cn-kicker">Cluster</span>
+                <span class="zh-cn-name">HPC</span>
+                <span class="zh-cn-chips"><span class="zh-cn-pill zh-cn-pill-accent">WES</span></span>
+              </div>
+            </div>
           </div>
         </figure>
       </div>
