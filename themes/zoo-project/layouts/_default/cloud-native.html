@@ -128,8 +128,8 @@ steps:
       <div class="zh-blocks">
         <article class="zh-card">
           <div class="zh-cn-title-row"><h3 class="zh-card-title">Calrissian</h3><span class="zh-badge">Default</span></div>
-          <p class="zh-small zh-muted">A CWL runner for Kubernetes. Each step of the workflow runs as a container, and the runner links the outputs of one step to the inputs of the next.</p>
-          <p class="zh-cn-note">Used when no profile is set</p>
+          <p class="zh-small zh-muted">A CWL runner for Kubernetes. Each step of the workflow runs as a container, and the runner links the outputs of one step to the inputs of the next. With dask-gateway deployed next to it, a step can also start its own Dask cluster to spread its work over several workers.</p>
+          <p class="zh-cn-note">Used when no profile is set; add skaffold profile <code>dask</code> for dask-gateway</p>
           <a class="zh-link" href="https://github.com/ZOO-Project/zoo-calrissian-runner">zoo-calrissian-runner on GitHub →</a>
         </article>
         <article class="zh-card">
@@ -139,7 +139,7 @@ steps:
           <a class="zh-link" href="https://github.com/ZOO-Project/zoo-argowf-runner">zoo-argowf-runner on GitHub →</a>
         </article>
         <article class="zh-card">
-          <h3 class="zh-card-title">WES</h3>
+          <h3 class="zh-card-title">Toil-WES</h3>
           <p class="zh-small zh-muted">Runs the workflow through a Workflow Execution Service (WES) API.</p>
           <p class="zh-cn-note">skaffold profile <code>wes</code></p>
           <a class="zh-link" href="https://github.com/ZOO-Project/zoo-wes-runner">zoo-wes-runner on GitHub →</a>
