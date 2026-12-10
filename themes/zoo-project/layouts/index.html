@@ -49,7 +49,7 @@
         <article class="zh-card">
           <ul class="ch-grid">
             <li>
-              <a href="https://zoo-project.github.io/docs/kernel/" class="ch-item ch-img-1" tabindex="-1" aria-hidden="true">
+              <a href="{{ site.Params.docsURL }}kernel/" class="ch-item ch-img-1" tabindex="-1" aria-hidden="true">
                 <div class="ch-info-wrap ch-info-wrap-1">
                   <div class="ch-info">
                     <div class="ch-info-front ch-img-1"></div>
@@ -65,12 +65,12 @@
           <h3 class="zh-card-title">ZOO-Kernel</h3>
           <p class="zh-card-tag">The WPS server, written in C</p>
           <p class="zh-small">Receives requests, checks the inputs against each service description, runs the code and returns the result. It handles synchronous and asynchronous execution and can chain several services into one workflow.</p>
-          <a class="zh-link" href="https://zoo-project.github.io/docs/kernel/">Read the Kernel docs →</a>
+          <a class="zh-link" href="{{ site.Params.docsURL }}kernel/">Read the Kernel docs →</a>
         </article>
         <article class="zh-card">
           <ul class="ch-grid">
             <li>
-              <a href="https://zoo-project.github.io/docs/services/" class="ch-item ch-img-2" tabindex="-1" aria-hidden="true">
+              <a href="{{ site.Params.docsURL }}services/" class="ch-item ch-img-2" tabindex="-1" aria-hidden="true">
                 <div class="ch-info-wrap ch-info-wrap-2">
                   <div class="ch-info">
                     <div class="ch-info-front ch-img-2"></div>
@@ -86,12 +86,12 @@
           <h3 class="zh-card-title">ZOO-Services</h3>
           <p class="zh-card-tag">More than 500 ready-to-use services</p>
           <p class="zh-small">A catalogue of processing services built on open source libraries: reprojection, raster algebra, vector geometry, image classification and more. Install them and they are immediately exposed by the Kernel.</p>
-          <a class="zh-link" href="https://zoo-project.github.io/docs/services/">Browse the catalogue →</a>
+          <a class="zh-link" href="{{ site.Params.docsURL }}services/">Browse the catalogue →</a>
         </article>
         <article class="zh-card">
           <ul class="ch-grid">
             <li>
-              <a href="https://zoo-project.github.io/docs/api/" class="ch-item ch-img-3" tabindex="-1" aria-hidden="true">
+              <a href="{{ site.Params.docsURL }}api/" class="ch-item ch-img-3" tabindex="-1" aria-hidden="true">
                 <div class="ch-info-wrap ch-info-wrap-3">
                   <div class="ch-info">
                     <div class="ch-info-front ch-img-3"></div>
@@ -107,12 +107,12 @@
           <h3 class="zh-card-title">ZOO-API</h3>
           <p class="zh-card-tag">Server-side JavaScript</p>
           <p class="zh-small">Write new services in JavaScript on the server and chain existing ones. Useful when a process is a sequence of steps — for example buffer, then intersect, then compute statistics.</p>
-          <a class="zh-link" href="https://zoo-project.github.io/docs/api/">Read the API docs →</a>
+          <a class="zh-link" href="{{ site.Params.docsURL }}api/">Read the API docs →</a>
         </article>
         <article class="zh-card">
           <ul class="ch-grid">
             <li>
-              <a href="https://zoo-project.github.io/docs/client/" class="ch-item ch-img-4" tabindex="-1" aria-hidden="true">
+              <a href="{{ site.Params.docsURL }}client/" class="ch-item ch-img-4" tabindex="-1" aria-hidden="true">
                 <div class="ch-info-wrap ch-info-wrap-4">
                   <div class="ch-info">
                     <div class="ch-info-front ch-img-4"></div>
@@ -128,7 +128,7 @@
           <h3 class="zh-card-title">ZOO-Client</h3>
           <p class="zh-card-tag">A JavaScript library for web apps</p>
           <p class="zh-small">Builds the requests, sends them to any WPS server and parses the responses, so a web map can offer processing tools to its users with a few lines of code.</p>
-          <a class="zh-link" href="https://zoo-project.github.io/docs/client/">Read the Client docs →</a>
+          <a class="zh-link" href="{{ site.Params.docsURL }}client/">Read the Client docs →</a>
         </article>
       </div>
       <article class="zh-card zh-card-dru">
@@ -152,7 +152,7 @@
           <h3 class="zh-dru-title">ZOO-Project-DRU</h3>
           <p class="zh-card-tag">Cloud Native, Interoperable Workflow Deployment &amp; Execution</p>
           <p>The Kernel with the OGC API – Processes – Part 2 draft: deploy CWL Application Packages as new processes while the server runs, and execute them on Kubernetes with Calrissian, Argo Workflows or WES. Installed with a Helm chart.</p>
-          <p class="zh-dru-links"><a class="zh-link" href="./cloud-native/">Discover ZOO-Project-DRU →</a><a class="zh-link" href="https://zoo-project.github.io/docs/kernel/dru.html">Read the DRU docs →</a></p>
+          <p class="zh-dru-links"><a class="zh-link" href="./cloud-native/">Discover ZOO-Project-DRU →</a><a class="zh-link" href="{{ site.Params.docsURL }}kernel/dru.html">Read the DRU docs →</a></p>
         </div>
       </article>
     </div>
@@ -207,7 +207,7 @@
           <h3 class="zh-card-title">Download →</h3>
           <p class="zh-small">Get the source code of the latest release, or clone the main branch from GitHub. The main branch is tested on GNU/Linux and Windows.</p>
         </a>
-        <a class="zh-start-card" href="https://zoo-project.github.io/docs/install/">
+        <a class="zh-start-card" href="{{ site.Params.docsURL }}install/">
           <h3 class="zh-card-title">Install →</h3>
           <p class="zh-small">Follow the installation guide for your platform: build from source, start it with Docker Compose, or deploy ZOO-Project-DRU on Kubernetes with its Helm chart.</p>
         </a>

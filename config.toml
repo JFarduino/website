@@ -9,6 +9,10 @@ description = 'The ZOO-Project is an open source processing platform, released u
   relatedtext = "Related"
   favicon = "/favicon.ico"
 
+  # Where the documentation links point. The Pages workflow overrides it
+  # (HUGO_PARAMS_DOCSURL) to serve a documentation preview at <site>/docs/.
+  docsURL = "https://zoo-project.github.io/docs/"
+
   #list items
   datesinlist = true
   authorsinlist = true

@@ -23,7 +23,7 @@
 
 
 
-	    <li><a href="https://zoo-project.github.io/docs/intro.html"><i class="fa fa-fw fa-info-circle"></i> Introduction</a></li>
+	    <li><a href="{{ site.Params.docsURL }}intro.html"><i class="fa fa-fw fa-info-circle"></i> Introduction</a></li>
 
 
 
@@ -74,7 +74,7 @@
 	    <li class="dropdown-header">Documentation</li>
 	    <li><a href="{{ "resources/userguide/" | relURL }}"{{ if eq $.RelPermalink ("resources/userguide/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-book"></i> User Guide</a></li>
 	    <li><a href="{{ "resources/workshops/" | relURL }}"{{ if eq $.RelPermalink ("resources/workshops/" | relURL) }} aria-current="page"{{ end }}><i class="fa fa-fw fa-laptop"></i> Workshops</a></li>
-	    <li><a href="https://zoo-project.github.io/docs/C_API/"><i class="fa fa-fw fa-file-code-o"></i> API</a></li>
+	    <li><a href="{{ site.Params.docsURL }}C_API/"><i class="fa fa-fw fa-file-code-o"></i> API</a></li>
 	    <li class="divider"></li>
 
 
@@ -107,7 +107,7 @@
 
 
 	    <li class="dropdown-header">Contribute</li>
-	    <li><a href="https://zoo-project.github.io/docs/contribute/index.html"><i class="fa fa-fw fa-user"></i> Contributor guide</a></li>
+	    <li><a href="{{ site.Params.docsURL }}contribute/index.html"><i class="fa fa-fw fa-user"></i> Contributor guide</a></li>
 	    
 	    <li class="divider"></li>
 
